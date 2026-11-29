@@ -7,7 +7,7 @@
   <meta name="description" content="Magyar akác inspirálta kozmetikai termékcsalád.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pinyon+Script&family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pinyon+Script&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <noscript><style>.loader { display: none !important; } body.is-loading { overflow: auto !important; }</style></noscript>
 </head>
@@ -28,19 +28,30 @@
     <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch to English">ENG</button>
     <div class="header-inner">
       <div class="brand">
-        <img class="leaf leaf-left" src="levelkek.png" alt="" width="417" height="335">
+        <img class="leaf leaf-left" src="levelkek2_bordo.png" alt="" width="371" height="217">
         <a class="logo" href="#" aria-label="Kiskeszkenő">Kiskeszkenő</a>
-        <img class="leaf leaf-right" src="levelkek.png" alt="" width="417" height="335">
+        <img class="leaf leaf-right" src="levelkek2_bordo.png" alt="" width="371" height="217">
       </div>
     </div>
   </header>
 
-  <section class="intro">
-    <div class="intro-card">
-      <p id="fulszoveg">
-        <span lang="hu">A Kiskeszkenő hajápoló termékcsalád a magyar akác – hungarikumként is számon tartott fa – virágából és fájából merít ihletet. A sampon, a balzsam, a hajolaj és a hajpakolás a haj természetes ápolását szolgálja, az akácfa fésű pedig kíméletesen bontja ki a gubancokat. A termékcsalád csomagolásának mintájában visszaköszönnek a magyar népi kultúrában használt hímzés motívumok. Termékcsaládunk nevét is a magyar hagyományokban használatos keszkenő kendő ihlette.</span>
-        <span lang="en">The Kiskeszkenő hair care product family draws its inspiration from the flowers and wood of the Hungarian acacia – a tree also regarded as a Hungarikum. The shampoo, conditioner, hair oil and hair mask are designed for the natural care of hair, while the acacia wood comb gently detangles knots. The pattern on the packaging echoes embroidery motifs from Hungarian folk culture. The name of our product family was also inspired by the keszkenő, a kerchief used in Hungarian traditions.</span>
-      </p>
+  <section class="intro" id="intro">
+    <div class="intro-inner">
+      <h1 class="intro-sub">
+        <span lang="hu">Magyar akác kozmetikai termékcsalád</span>
+        <span lang="en">Hungarian acacia cosmetic product family</span>
+      </h1>
+      <div class="intro-text">
+        <div lang="hu">
+          <p>A Kiskeszkenő hajápoló termékcsalád a magyar akác – hungarikumként is számon tartott fa – virágából és fájából merít ihletet. A sampon, a balzsam, a hajolaj és a hajpakolás a haj természetes ápolását szolgálja, az akácfa fésű pedig kíméletesen bontja ki a gubancokat.</p>
+          <div class="intro-rest"><div><p>A termékcsalád csomagolásának mintájában visszaköszönnek a magyar népi kultúrában használt hímzés motívumok. Termékcsaládunk nevét is a magyar hagyományokban használatos keszkenő kendő ihlette.</p></div></div>
+        </div>
+        <div lang="en">
+          <p>The Kiskeszkenő hair care product family draws its inspiration from the flowers and wood of the Hungarian acacia – a tree also regarded as a Hungarikum. The shampoo, conditioner, hair oil and hair mask are designed for the natural care of hair, while the acacia wood comb gently detangles knots.</p>
+          <div class="intro-rest"><div><p>The pattern on the packaging echoes embroidery motifs from Hungarian folk culture. The name of our product family was also inspired by the keszkenő, a kerchief used in Hungarian traditions.</p></div></div>
+        </div>
+      </div>
+      <button class="intro-more" id="intro-more" type="button" aria-expanded="false">Olvass tovább →</button>
     </div>
   </section>
 
@@ -49,7 +60,7 @@
     A data-images attribútumba vesszővel elválasztva írhatsz képfájlokat
     (pl. data-images="kepek/sampon-1.jpg,kepek/sampon-2.jpg"). Ha több van, lapozható.
     Ha nincs megadva, a kártya saját textúrája látszik. A "tex-speckle", "tex-burst",
-    "tex-teal" a CSS-ben lévő textúrák nevei – ezek helyettesítik a képet addig, amíg nincs fotó.
+    "tex-rose" a CSS-ben lévő textúrák nevei – ezek helyettesítik a képet addig, amíg nincs fotó.
 
     Nyelvek: minden szövegnek van egy lang="hu" és egy lang="en" változata,
     az oldal mindig csak az aktuális nyelvűt mutatja.
@@ -58,8 +69,8 @@
     <div class="grid">
 
       <!-- 1. Sampon -->
-      <article class="card" data-images="tex-speckle,tex-burst,tex-teal">
-        <div class="card-img tex-speckle" role="img" data-aria-hu="Világoszöld mintázat" data-aria-en="Light green pattern"></div>
+      <article class="card" data-images="tex-speckle,tex-burst,tex-rose">
+        <div class="card-img tex-speckle" role="img" data-aria-hu="Rózsaszín mintázat" data-aria-en="Pink pattern"></div>
         <div class="card-body">
           <h2><span lang="hu">Magyar akác sampon</span><span lang="en">Hungarian acacia shampoo</span></h2>
           <p class="preview">
@@ -116,7 +127,7 @@
 
       <!-- 2. Hajbalzsam -->
       <article class="card" data-images="tex-burst">
-        <div class="card-img tex-burst" role="img" data-aria-hu="Bézs-zöld mintázat" data-aria-en="Beige and green pattern"></div>
+        <div class="card-img tex-burst" role="img" data-aria-hu="Krém-rózsaszín mintázat" data-aria-en="Cream and pink pattern"></div>
         <div class="card-body">
           <h2><span lang="hu">Magyar akác hajbalzsam</span><span lang="en">Hungarian acacia conditioner</span></h2>
           <p class="preview">
@@ -172,8 +183,8 @@
       </article>
 
       <!-- 3. Hajápoló olaj -->
-      <article class="card" data-images="tex-teal">
-        <div class="card-img tex-teal" role="img" data-aria-hu="Pasztellzöld színátmenet" data-aria-en="Pastel green gradient"></div>
+      <article class="card" data-images="tex-rose">
+        <div class="card-img tex-rose" role="img" data-aria-hu="Rózsaszín színátmenet" data-aria-en="Pink gradient"></div>
         <div class="card-body">
           <h2><span lang="hu">Magyar akác hajápoló olaj</span><span lang="en">Hungarian acacia hair care oil</span></h2>
           <p class="preview">
@@ -230,7 +241,7 @@
 
       <!-- 4. Hajpakolás -->
       <article class="card" data-images="tex-speckle">
-        <div class="card-img tex-speckle" role="img" data-aria-hu="Világoszöld mintázat" data-aria-en="Light green pattern"></div>
+        <div class="card-img tex-speckle" role="img" data-aria-hu="Rózsaszín mintázat" data-aria-en="Pink pattern"></div>
         <div class="card-body">
           <h2><span lang="hu">Magyar akác hajpakolás</span><span lang="en">Hungarian acacia hair mask</span></h2>
           <p class="preview">
@@ -279,7 +290,7 @@
 
       <!-- 5. Fésű -->
       <article class="card" data-images="tex-burst">
-        <div class="card-img tex-burst" role="img" data-aria-hu="Bézs-zöld mintázat" data-aria-en="Beige and green pattern"></div>
+        <div class="card-img tex-burst" role="img" data-aria-hu="Krém-rózsaszín mintázat" data-aria-en="Cream and pink pattern"></div>
         <div class="card-body">
           <h2><span lang="hu">Magyar akácfa fésű</span><span lang="en">Hungarian acacia wood comb</span></h2>
           <p class="preview">
@@ -322,6 +333,47 @@
         </div>
       </article>
 
+      <!-- 6. Termékdisplay (TODO: a szöveg ideiglenes, cseréld a valódi adatokra) -->
+      <article class="card" data-images="tex-kraft">
+        <div class="card-img tex-kraft" role="img" data-aria-hu="Karton mintázat" data-aria-en="Cardboard pattern"></div>
+        <div class="card-body">
+          <h2><span lang="hu">Termékdisplay</span><span lang="en">Product display</span></h2>
+          <p class="preview">
+            <span lang="hu">Kartonból készült display, amelyben a Kiskeszkenő termékcsalád tagjai együtt, rendezetten mutatkozhatnak be.</span>
+            <span lang="en">A cardboard display that presents the members of the Kiskeszkenő product family together in one neat arrangement.</span>
+          </p>
+          <button class="more" type="button"><span lang="hu">Több…</span><span lang="en">More…</span></button>
+          <template class="extra">
+            <div lang="hu">
+              <h3>Tartalom</h3>
+              <p>Sampon, hajbalzsam, hajápoló olaj, hajpakolás és akácfa fésű.</p>
+              <h3>Anyag</h3>
+              <p>Karton.</p>
+              <h3>Egyéb információk</h3>
+              <dl>
+                <dt>Származási hely:</dt> <dd>Magyarország</dd>
+                <dt>Gyártás helye:</dt> <dd>Magyarország</dd>
+                <dt>Felelős személy:</dt> <dd>Kiskeszkenő Kozmetikum Kft.</dd>
+                <dt>Cím:</dt> <dd>1034 Budapest, Doberdó út 6.</dd>
+              </dl>
+            </div>
+            <div lang="en">
+              <h3>Contents</h3>
+              <p>Shampoo, conditioner, hair care oil, hair mask and acacia wood comb.</p>
+              <h3>Material</h3>
+              <p>Cardboard.</p>
+              <h3>Other information</h3>
+              <dl>
+                <dt>Place of origin:</dt> <dd>Hungary</dd>
+                <dt>Place of manufacture:</dt> <dd>Hungary</dd>
+                <dt>Responsible person:</dt> <dd>Kiskeszkenő Kozmetikum Kft.</dd>
+                <dt>Address:</dt> <dd>Doberdó út 6., 1034 Budapest, Hungary</dd>
+              </dl>
+            </div>
+          </template>
+        </div>
+      </article>
+
     </div>
   </main>
 
@@ -329,9 +381,9 @@
     <div class="footer-inner">
       <div class="footer-brand">
         <div class="footer-title">
-          <img class="leaf leaf-left" src="levelkek.png" alt="" width="417" height="335">
+          <img class="leaf leaf-left" src="levelkek2_bordo.png" alt="" width="371" height="217">
           <span class="logo logo-footer">Kiskeszkenő</span>
-          <img class="leaf leaf-right" src="levelkek.png" alt="" width="417" height="335">
+          <img class="leaf leaf-right" src="levelkek2_bordo.png" alt="" width="371" height="217">
         </div>
         <p>
           <span lang="hu">Magyar akác inspirálta kozmetikai termékcsalád.</span>
@@ -463,6 +515,8 @@
           desc: 'Magyar akác inspirálta kozmetikai termékcsalád.',
           toggle: 'ENG',
           toggleLabel: 'Switch to English',
+          readMore: 'Olvass tovább →',
+          readLess: 'Kevesebb ↑',
           close: 'Bezárás',
           prev: 'Előző kép',
           next: 'Következő kép',
@@ -473,6 +527,8 @@
           desc: 'A cosmetic product family inspired by the Hungarian acacia.',
           toggle: 'HUN',
           toggleLabel: 'Váltás magyar nyelvre',
+          readMore: 'Read more →',
+          readLess: 'Show less ↑',
           close: 'Close',
           prev: 'Previous image',
           next: 'Next image',
@@ -500,6 +556,18 @@
       var index = 0;
       var closing = false;
 
+      var introEl = document.getElementById('intro');
+      var moreBtn = document.getElementById('intro-more');
+      function updateMore() {
+        var openNow = introEl.classList.contains('is-open');
+        moreBtn.textContent = openNow ? STR[lang].readLess : STR[lang].readMore;
+        moreBtn.setAttribute('aria-expanded', openNow ? 'true' : 'false');
+      }
+      moreBtn.addEventListener('click', function () {
+        introEl.classList.toggle('is-open');
+        updateMore();
+      });
+
       function setLang(l) {
         lang = (l === 'en') ? 'en' : 'hu';
         var s = STR[lang];
@@ -509,6 +577,7 @@
         if (meta) meta.setAttribute('content', s.desc);
 
         langBtn.textContent = s.toggle;
+        updateMore();
         langBtn.setAttribute('aria-label', s.toggleLabel);
         closeBtn.setAttribute('aria-label', s.close);
         prevBtn.setAttribute('aria-label', s.prev);
